@@ -1,0 +1,10 @@
+name: VulcanoTrade
+main: net.mathias.vulcanoTrade.VulcanoTradePlugin
+version: 1.0.0
+api-version: '1.21'
+description: GUI Trade System
+
+commands:
+  trade:
+    description: Starte einen Trade mit einem Spieler
+    usage: /trade <Spieler>
